@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra historia</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #fdecef, #ffffff);
+      color: #333;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      padding: 25px 18px;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #c94f7c;
+    }
+
+    h1 { margin-bottom: 10px; }
+
+    p {
+      line-height: 1.8;
+      font-size: 16px;
+      margin-bottom: 22px;
+    }
+
+    .section {
+      margin: 55px 0;
+    }
+
+    .photo {
+      width: 100%;
+      height: 230px;       /* todas del mismo alto */
+      border-radius: 18px;
+      overflow: hidden;
+      margin: 25px auto;   /* centra el div */
+      display: flex;
+      align-items: center;
+      justify-content: center; /* centra la imagen dentro */
+      background: #f5cbd7;
+    }
+
+    .photo img {
+      max-width: 100%;     /* que no se salga horizontalmente */
+      height: 100%;        /* mismo alto para todas */
+      object-fit: cover;   /* se recorta pero no se deforma */
+      display: block;      /* elimina espacio inferior */
+      margin: 0 auto;      /* centra la imagen */
+    }
+
+    .final {
+      background: #fff0f5;
+      padding: 30px 22px;
+      border-radius: 22px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+
+    .interactive {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .interactive button {
+      background: #c94f7c;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.2s;
+    }
+
+    .interactive button:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      margin: 50px 0 15px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      p { font-size: 15px; }
+      .photo { height: 190px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Nuestra historia</h1>
+
+    <div class="section">
+      <p>No sé si existan momentos perfectos, pero sí creo que hay sentimientos que no se pueden guardar.</p>
+      <p>Lo nuestro no empezó con una intención clara ni con palabras ensayadas. Éramos solo dos personas compartiendo juegos, amigos y risas. Pero incluso en esa simpleza, algo en ti empezó a llamar mi atención.</p>
+      <div class="photo"><img src="imagenes amada/grupo.jpeg"jugando juntos"></div>
+      <p>Había algo en tu forma de hablar, en tu voz, que me hacía quedarme escuchando un poco más.</p>
+    </div>
+
+    <div class="section">
+      <h2>Cuando empezó a sentirse diferente</h2>
+      <p>Con el tiempo llegaron los mensajes, Instagram, TikTok y esas conversaciones que parecían no tener fin. Hablábamos de todo: de cosas simples, de romance, de Dandadan… y sin darme cuenta, cada charla hacía que me gustara conocerte más.</p>
+      <div class="photo"><img src="imagenes amada/romance dandadan.jpeg" alt="romance Dandadan"></div>
+      <p>Me marcó mucho cuando me contaste ese momento en el que empezaste a sentir algo por mí. Saberlo me hizo entender que no era el único que estaba cambiando, que lo nuestro se estaba construyendo desde los dos lados.</p>
+      <p>Todo fue creciendo sin presión, solo siendo honestos con lo que sentíamos, dejándolo fluir de la forma más bonita posible.</p>
+    </div>
+
+    <div class="section">
+      <h2>Interactúa un poco mi amor 💌</h2>
+      <div class="interactive">
+        <button onclick="alert('Mi corazón te pertenece desde el primer momento en que llegaste a mi vida. Cada latido lleva tu nombre, cada pensamiento te busca y cada día te elige sin dudar. Eres mi paz, mi alegría y el amor que siempre soñé ❤️✨')">  💖 Mi Corazón</button>
+        <button onclick="alert('Amor de mi vida, contigo entendí lo que es amar de verdad. Eres mi refugio, mi felicidad y mi razón para sonreír cada día. No importa el tiempo ni la distancia, siempre te elegiré a ti, hoy y siempre 💞✨')">Amor de mi Vida 🌹 </button>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Ese día que no voy a olvidar</h2>
+      <p>Hubo un momento que se quedó grabado en mí. Ese día en Roblox.</p>
+      <div class="photo"><img src="imagenes amada/roblox.jpeg" alt="Roblox"></div>
+      <p>Ahí entendí que había algo en ti que encajaba conmigo, algo que me hacía sentir tranquilo, comprendido y acompañado.</p>
+    </div>
+
+    <div class="section">
+      <h2>Nuestra primera videollamada</h2>
+      <div class="photo"><img src="imagenes amada/videollamada.jpeg" alt="videollamada"></div>
+      <p>Verte por primera vez fue increíble. No parabas de reír, y yo no podía dejar de sonreír mientras te miraba.</p>
+      <p>En ese instante supe que quería seguir compartiendo momentos contigo, conocer cada parte de ti y seguir construyendo algo real a tu lado.</p>
+    </div>
+
+    <div class="section final">
+      <p>Desde entonces, lo nuestro ha crecido de una forma muy bonita. Hemos hablado, hemos aclarado diferencias y nos hemos escuchado. Eso me demuestra que lo que tenemos no es solo emoción, sino cariño, compromiso y verdad.</p>
+      <p>Me gusta lo que somos juntos. Me gusta cómo me haces sentir, cómo confías en mí, cómo compartes tus pensamientos y tus emociones.</p>
+      <p style="text-align:center; font-weight:bold; color:#c94f7c; font-size:18px;">Gracias por ser mi novia 🤍</p>
+    </div>
+
+    <footer>Hecho con amor, solo para ti.</footer>
+
+  </div>
+
+</body>
+</html>
